@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Aditya 👋
 
-<!--
-**adityaztpl/adityaztpl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Intern Developer at Zestorm Technologies  
+🔧 Working on .NET, APIs, GitHub workflows  
+📍 Pune, India  
 
-Here are some ideas to get you started:
+## 🚀 Skills
+- .NET, Visual Studio, Dapper, ADO.NET
+- Git & GitHub workflows
+- API integrations & troubleshooting
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎓 Certifications
+- Microsoft Certified: Azure Fundamentals
+- GitHub Foundations
+- Any other certs you have...
+
+## 📂 Featured Projects
+-  
+- Other repos you want to highlight
+
+## 📫 Connect with me
+- Email: aditya@zestorm.com
+- LinkedIn: [Your LinkedIn Profile](https://linkedin.com/in/aditya-shinde-iim)
