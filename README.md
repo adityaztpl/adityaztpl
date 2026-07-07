@@ -3,11 +3,6 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=adityaztpl&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" height="165" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=adityaztpl&theme=tokyonight&hide_border=true" alt="GitHub Streak" height="165" />
-</p>
-
-<p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1d4ed8&height=180&section=header&text=Welcome%20to%20my%20space!&fontSize=34&fontAlignY=35&desc=Code%20%7C%20Build%20%7C%20Learn&descAlignY=55&descAlign=50&fontColor=ffffff" alt="Header Wave" />
 </p>
 
@@ -56,8 +51,10 @@ I’m **Aditya**, an intern developer at **Zestorm Technologies** who enjoys bui
 ## 📈 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=adityaztpl&theme=tokyo-night&hide_border=true" alt="Activity Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=adityaztpl&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph" />
 </p>
+
+> If the graph ever fails to load, it is usually a temporary GitHub API or service-rate issue. Refreshing later usually fixes it.
 
 ## 🧰 Developer Toolbox
 
